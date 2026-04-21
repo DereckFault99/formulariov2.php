@@ -1,0 +1,79 @@
+/* agrega una imagen de fondo para la pagina web ademas de características como que no se repita y que no cambie su forma al cambiar zoom */
+body{
+    background : url("https://periodicocorreo.com.mx/__export/sites/correo/img/2024/02/09/little-ceasars-pizza-fb-601987345.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+    /* div para ponerlo en el centro de la pagina web */
+.div-box{
+    
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+/* formulario decorado */
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+width: 400px;          
+    padding: 20px;         
+    background: white;     
+    border-radius: 10px;  
+align-items: center;
+    box-shadow: 
+        rgba(0, 0, 0, 0.16) 0px 1px 4px, 
+        rgb(51, 51, 51) 0px 0px 0px 3px;}
+
+form:hover{
+    background: rgb(241, 127, 81);
+    opacity: 0.8;
+    width: 410px;
+    padding: 25px;
+    border-radius: 12px;
+    align-items: center;
+    box-shadow: 
+        rgba(255, 123, 0, 0.16) 0px 3px 6px, 
+        rgb(255, 94, 0) 0px 0px 0px 6px;
+
+}        
+
+/* agregar estilo a los campos del formulario */
+form label{
+    align-self: flex-start; 
+    margin-top: 10px;
+    opacity: 1;
+}
+
+form input{
+    opacity: 1;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+form input:hover{
+    opacity: 0.8;
+    width: 100%;
+    margin-bottom: 15px;
+    background: rgb(120, 190, 255);
+}
+
+.caja2{
+    position: relative;
+    display: flex;
+    left: 740px;
+    bottom: -20px;
+    border-radius: 10px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    background: white;   
+    width: 20%;  
+    box-shadow: 
+        rgba(129, 129, 129, 0.16) 0px 3px 6px, 
+        rgb(255, 94, 0) 0px 0px 0px 6px;
+
+    
+}
